@@ -89,22 +89,7 @@ iotrix/
 ├── Phase_One_Question_SET.pdf  # Original requirements
 ├──.venv/                      # Python virtual environment
 └── README.md                   # This file
-```
 
----
-
-## ✅ Completion Status
-
-| Section | Description | Marks | Status | Score |
-|---------|-------------|-------|--------|-------|
-| **Section A** | Hardware (User IoT Block) | - | ✅ Complete | - |
-| **Section B** | Backend & Software System | 25 | ✅ Complete | 25/25 |
-| **Section C** | Integration & Testing | 15 | ✅ Complete | 15/15 |
-| **Section D** | Documentation | 20 | ✅ Complete | 20/20 |
-| **Section E** | Big Idea Evaluation | 40 |  Pending | - |
-| **TOTAL** | | **100** | | **60/60** ✅ |
-
----
 
 ##  Features Implemented
 
@@ -343,14 +328,6 @@ Prepare presentation covering:
 
 **All content is ready** - just needs effective presentation!
 
----
-
-## 📜 License & Credits
-
-**Project**: AERAS (Accessible E-Rickshaw Automation System)  
-**Version**: 1.0.0  
-**Date**: November 2025  
-**Competition**: IoT Hackathon Phase 1
 
 ### Technologies
 - Python, Flask, SQLAlchemy
@@ -360,3 +337,4 @@ Prepare presentation covering:
 
 
 *For detailed documentation, see `section_d/00_README.md`*
+
