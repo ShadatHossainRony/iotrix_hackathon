@@ -1,0 +1,10 @@
+# AERAS Testing Requirements
+# Section C - Integration & Testing
+
+# Testing Framework
+pytest>=7.4.0
+pytest-cov>=4.1.0
+
+# Import dependencies from Section B
+# Install Section B requirements first:
+# pip install -r ../section_b/backend/requirements.txt
